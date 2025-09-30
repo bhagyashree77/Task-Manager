@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Creative Task Manager</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Creative Task Manager</h1>
+            <p>Stay productive & track your progress with style</p>
+        </header>
+
+        <section class="input-section">
+            <input type="text" id="taskInput" placeholder="Add your next big task..." autocomplete="off" />
+            <button id="addTaskBtn" aria-label="Add Task">+</button>
+        </section>
+
+        <section class="tasks-section">
+            <ul id="taskList" aria-live="polite"></ul>
+        </section>
+
+        <section class="progress-section">
+            <label for="progressBar">Progress:</label>
+            <progress id="progressBar" value="0" max="100"></progress>
+            <span id="progressPercent">0%</span>
+        </section>
+
+        <footer>
+            <small>Made by Creative Developer</small>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
